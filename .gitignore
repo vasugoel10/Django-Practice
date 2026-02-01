@@ -1,0 +1,14 @@
+# Ignore the virtual environment folder
+.djangoEnv/
+venv/
+env/
+
+# Ignore the database (local data shouldn't be on git)
+db.sqlite3
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore OS generated files
+.DS_Store
