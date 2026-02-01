@@ -48,9 +48,5 @@ def Data(request):
         object.phone=phone
         object.email=email
         Dat.append(object)
-    content="<table border='1px'><tr><td>First Name</td><td>Last Name</td><td>Full name</td><td>Phone</td><td>E-mail</td></tr>"
-    for i in Dat:
-        content+="<tr><td>"+i.first_name.capitalize()+"</td><td>"+i.last_name.capitalize()+"</td><td>"+i.first_name.capitalize()+" "+i.last_name.capitalize()+"</td><td>"+i.phone+"</td><td>"+i.email+"</td></tr>"
-
-    content+="</table>"
-    return HttpResponse(content)
+        return render(request, 'xyz.html', {'Dat': Dat})
+    
